@@ -283,7 +283,7 @@
       "duration": "0:35",
       "url": "portfolio-videos/reel-take-01.mp4",
       "thumb": "portfolio-videos/posters/reel-take-01.jpg",
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "v07",
@@ -293,7 +293,7 @@
       "duration": "1:01",
       "url": "portfolio-videos/reel-take-02.mp4",
       "thumb": "portfolio-videos/posters/reel-take-02.jpg",
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "v08",
