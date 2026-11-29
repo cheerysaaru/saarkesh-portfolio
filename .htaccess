@@ -1,0 +1,5 @@
+# Block git metadata (.git/, .gitignore) and other hidden config files
+# (.env, .htaccess) so they can't be downloaded from the live site.
+# /.well-known/ is not affected, so SSL renewals keep working.
+RewriteEngine On
+RewriteRule (^|/)\.(git|env|ht) - [F,L]
