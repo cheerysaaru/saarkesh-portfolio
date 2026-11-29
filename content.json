@@ -10,7 +10,7 @@
     "email": "cheerysaark@gmail.com",
     "location": "Colombo, Sri Lanka",
     "portrait": "images/portrait.jpg",
-    "portraitAlt": "Saarkesh, video editor and graphic designer based in Colombo",
+    "portraitAlt": "Saarkesh, software engineer, video editor and graphic designer in Colombo",
     "greeting": "Hey, I'm Saarkesh.",
     "shareImage": "",
     "links": [
@@ -31,10 +31,10 @@
   "roles": {
     "video": {
       "label": "Video Editor",
-      "seoTitle": "Saarkesh — Video Editor, Colombo",
-      "seoDesc": "Saarkesh — video editor based in Colombo. Reels & social edits, wedding films, YouTube edits and storytelling videos.",
+      "seoTitle": "Saarkesh — Software Engineer in Colombo | Video Editing Portfolio",
+      "seoDesc": "Saarkesh is a software engineer and full-stack developer in Colombo, Sri Lanka. This is the video editing portfolio: reels, wedding films, YouTube edits and storytelling videos.",
       "headline": "Video Editor Portfolio.",
-      "intro": "Reels cut to the beat, wedding films with a story, and YouTube edits that keep people watching — made in Colombo by Saarkesh.",
+      "intro": "Reels cut to the beat, wedding films with a story, and YouTube edits that keep people watching — made in Colombo by Saarkesh, a software engineer who also edits video.",
       "skills": [
         "Reels",
         "Beat-synced Edits",
@@ -43,7 +43,7 @@
         "YouTube Edits",
         "Storytelling"
       ],
-      "bio": "I'm a video editor based in Colombo. Most of my work is reels and social media edits — cut tight to the audio, layered with sound effects, and finished with motion graphics that I'm honestly still leveling up on.\n\nI also edit wedding films and wedding reels, YouTube videos, and storytelling-style informative videos. I'm still learning, still improving, and I care a lot about pacing: making sure every second earns its place.\n\nIf your footage needs rhythm and structure, let's talk.",
+      "bio": "I'm a software engineer and full-stack developer based in Colombo — that's my main work. Alongside it, I edit video: mostly reels and social media edits, cut tight to the audio, layered with sound effects, and finished with motion graphics.\n\nI also edit wedding films and wedding reels, YouTube videos, and storytelling-style informative videos. I care a lot about pacing: making sure every second earns its place.\n\nIf your footage needs rhythm and structure, let's talk.",
       "focus": "Reels, social media edits, motion graphics",
       "contactLine": "Let's cut something great.",
       "experienceLabel": "Experience",
@@ -119,10 +119,10 @@
     },
     "design": {
       "label": "Graphic Designer",
-      "seoTitle": "Saarkesh — Graphic Designer, Colombo",
-      "seoDesc": "Saarkesh — graphic designer based in Colombo. Social media graphics, posters, logos and branding.",
+      "seoTitle": "Saarkesh — Software Engineer in Colombo | Graphic Design Portfolio",
+      "seoDesc": "Saarkesh is a software engineer and full-stack developer in Colombo, Sri Lanka. This is the graphic design portfolio: social media graphics, posters, logos and branding.",
       "headline": "Graphic Design Portfolio.",
-      "intro": "Posters that stop the scroll, logos with a point of view, and social graphics that make a brand feel real — designed in Colombo by Saarkesh.",
+      "intro": "Posters that stop the scroll, logos with a point of view, and social graphics that make a brand feel real — designed in Colombo by Saarkesh, a software engineer who also designs.",
       "skills": [
         "Social Graphics",
         "Posters",
@@ -131,7 +131,7 @@
         "Thumbnails",
         "Layouts"
       ],
-      "bio": "I'm also a graphic designer based in Colombo. I design social media graphics, posters, logos and brand visuals — clean layouts, strong type, and ideas that read at a glance.\n\nComing from video editing, I think a lot about rhythm and hierarchy: where the eye lands first and what it does next. I'm still learning, still improving, and I care about making every element earn its place.\n\nIf your brand needs a look that sticks, let's talk.",
+      "bio": "I'm also a graphic designer based in Colombo. I design social media graphics, posters, logos and brand visuals — clean layouts, strong type, and ideas that read at a glance.\n\nComing from video editing, I think a lot about rhythm and hierarchy: where the eye lands first and what it does next. I care about making every element earn its place.\n\nIf your brand needs a look that sticks, let's talk.",
       "focus": "Social graphics, posters, logos, branding",
       "contactLine": "Let's make something great.",
       "experienceLabel": "Experience",

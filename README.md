@@ -1,6 +1,6 @@
 # Saarkesh — Portfolio
 
-Single-page portfolio for **Saarkesh**, video editor and graphic designer in Colombo.
+Portfolio for **Saarkesh**, software engineer and full-stack developer in Colombo, who also does video editing and graphic design.
 
 ## Editing the site
 
